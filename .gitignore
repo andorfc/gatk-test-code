@@ -1,0 +1,3 @@
+selftest_out/
+*.out
+__pycache__/

@@ -1,0 +1,4 @@
+# sample	R1	R2      (tab-separated; a sample with several FASTQ pairs gets one line per pair)
+B73	/project/your_project/fastq/B73_L001_R1.fastq.gz	/project/your_project/fastq/B73_L001_R2.fastq.gz
+B73	/project/your_project/fastq/B73_L002_R1.fastq.gz	/project/your_project/fastq/B73_L002_R2.fastq.gz
+Mo17	/project/your_project/fastq/Mo17_R1.fastq.gz	/project/your_project/fastq/Mo17_R2.fastq.gz
